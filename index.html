@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Happy Sweet 16 💙</title>
+<meta name="claude:search" content="Website kejutan ulang tahun ke-16 berbahasa Indonesia bertema biru. Ada hitung mundur, teks ketikan, kue dengan lilin angka yang bisa ditiup, confetti, surat ucapan, galeri foto polaroid, dan animasi bintang serta gelembung.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg1:#e8f4ff;--bg2:#9fd0ff;--bg3:#5aa7ff;--fg:#0b2a55;--card:#ffffffd9;--ac:#1f6fe5;--ac2:#00b4ff;--glow:#1f6fe555;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#050d24;--bg2:#0a2260;--bg3:#1650b8;--fg:#e6f2ff;--card:#ffffff17;--ac:#4da3ff;--ac2:#27d3ff;--glow:#4da3ff66}}
+:root[data-theme="dark"]{--bg1:#050d24;--bg2:#0a2260;--bg3:#1650b8;--fg:#e6f2ff;--card:#ffffff17;--ac:#4da3ff;--ac2:#27d3ff;--glow:#4da3ff66}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--fg);background:linear-gradient(180deg,var(--bg1),var(--bg2) 55%,var(--bg3));background-attachment:fixed;text-align:center;overflow-x:hidden}
+#bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite;box-shadow:0 0 6px #fff}
+.bub{position:absolute;bottom:-60px;border-radius:50%;border:1.5px solid #ffffffaa;background:radial-gradient(circle at 30% 30%,#ffffffcc,#ffffff22 60%);animation:rise linear infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.3)}}
+@keyframes rise{to{transform:translateY(-115vh) translateX(30px)}}
+section{position:relative;z-index:1;min-height:100vh;display:none;flex-direction:column;align-items:center;justify-content:center;padding:28px 18px;gap:18px}
+section.on{display:flex;animation:in .9s ease}
+@keyframes in{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2rem,8vw,3.4rem);margin:0;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.2}
+p{max-width:34rem;line-height:1.7;margin:0;font-size:1.1rem}
+button{font:inherit;font-size:1.05rem;padding:13px 28px;border:0;border-radius:999px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;cursor:pointer;box-shadow:0 8px 24px var(--glow);transition:transform .15s}
+button:hover{transform:translateY(-2px)}button:active{transform:scale(.96)}
+.gift{font-size:4.5rem;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(4deg)}}
+.cd{display:flex;gap:10px;justify-content:center}
+.cd div{background:var(--card);backdrop-filter:blur(6px);border-radius:14px;padding:10px 14px;min-width:68px;box-shadow:0 6px 20px var(--glow)}
+.cd b{display:block;font-size:1.6rem;color:var(--ac)}.cd span{font-size:.75rem;opacity:.8}
+#type{min-height:5em;font-size:1.35rem;max-width:30rem;line-height:1.6}
+.cake{position:relative;width:260px;height:230px;margin-top:40px}
+.cake i{position:absolute;display:block;border-radius:14px}
+.l1{bottom:0;left:0;right:0;height:84px;background:linear-gradient(#5aa7ff,#2f6fe0)}
+.l2{bottom:84px;left:28px;right:28px;height:70px;background:linear-gradient(#a8d4ff,#6fb2ff)}
+.l1:before,.l2:before{content:"";position:absolute;top:0;left:0;right:0;height:18px;background:#fff;border-radius:14px 14px 22px 22px;opacity:.95}
+.plate{position:absolute;bottom:-12px;left:-20px;right:-20px;height:14px;border-radius:50%;background:#ffffffaa;box-shadow:0 6px 16px #0003}
+.num{position:absolute;bottom:152px;width:44px;height:70px;border-radius:10px;background:linear-gradient(#fff,#cfe6ff);color:var(--ac);font-weight:700;font-size:2.8rem;line-height:70px;box-shadow:0 4px 10px #0003}
+.n1{left:78px}.n2{left:136px}
+.flame{position:absolute;bottom:222px;width:18px;height:30px;background:radial-gradient(#fff9b0,#ffb400 60%,transparent 70%);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:fl .4s infinite alternate;cursor:pointer;transition:opacity .5s;filter:drop-shadow(0 0 8px #ffd34d)}
+.f1{left:91px}.f2{left:149px}
+.flame.off{opacity:0;pointer-events:none}
+@keyframes fl{to{transform:scale(1.15,.92) rotate(3deg)}}
+.letter{background:var(--card);backdrop-filter:blur(8px);border-radius:20px;padding:26px;max-width:38rem;text-align:left;box-shadow:0 12px 40px var(--glow);white-space:pre-line;line-height:1.85;font-size:1.05rem;border:1px solid #ffffff55}
+.gal{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;width:100%;max-width:720px}
+.pol{width:150px;background:#fff;padding:8px 8px 10px;border-radius:6px;box-shadow:0 8px 22px #0004;transform:rotate(var(--r));transition:transform .25s;cursor:pointer;color:#0b2a55}
+.pol:hover{transform:rotate(0) scale(1.06)}
+.pol .ph{width:100%;aspect-ratio:1;background:#dbeaff;display:flex;align-items:center;justify-content:center;font-size:.85rem;overflow:hidden;color:#1f6fe5}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol small{display:block;margin-top:6px;font-size:.78rem;min-height:1.1em}
+#lb{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:20}
+#lb.on{display:flex}#lb img{max-width:92vw;max-height:88vh;border-radius:10px}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:9}
+.fl{position:fixed;bottom:-40px;font-size:28px;animation:up linear forwards;pointer-events:none;z-index:8}
+@keyframes up{to{transform:translateY(-115vh) rotate(20deg)}}
+.big16{font-size:clamp(5rem,28vw,9rem);font-weight:700;margin:0;background:linear-gradient(135deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+
+.moon{position:absolute;top:8%;right:10%;width:clamp(70px,18vw,130px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#d6ebff 55%,#9fd0ff);box-shadow:0 0 60px 20px #ffffff66,0 0 140px 60px var(--glow);animation:bob 6s ease-in-out infinite;z-index:0}
+#clip{overflow:hidden}
+#stage{position:relative;z-index:2;width:100%;max-width:40rem;min-height:40vh;display:flex;align-items:center;justify-content:center}
+.scene{position:absolute;width:100%;font-size:clamp(1.6rem,6.2vw,2.6rem);line-height:1.4;padding:0 10px;animation:sc ease both;text-shadow:0 2px 18px var(--glow)}
+.scene.hl{font-weight:700;font-size:clamp(2rem,8vw,3.4rem);background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.scene.num16{font-weight:700;font-size:clamp(7rem,38vw,14rem);line-height:1;background:linear-gradient(135deg,var(--ac),var(--ac2),#fff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px var(--glow))}
+@keyframes sc{0%{opacity:0;filter:blur(16px);transform:scale(.9) translateY(14px)}16%{opacity:1;filter:blur(0);transform:scale(1) translateY(0)}84%{opacity:1;filter:blur(0);transform:scale(1.04)}100%{opacity:0;filter:blur(12px);transform:scale(1.1) translateY(-10px)}}
+#barw{position:absolute;left:8%;right:8%;bottom:calc(26px + env(safe-area-inset-bottom,0px));height:3px;border-radius:3px;background:#ffffff44;z-index:3}
+#bar{height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 0 10px var(--ac2)}
+#skip{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:14px;z-index:3;padding:8px 16px;font-size:.9rem;background:var(--card);color:var(--fg);box-shadow:none;backdrop-filter:blur(6px)}
+.shoot{position:absolute;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff);transform:rotate(25deg);opacity:0;animation:sh 1.3s ease-out forwards;z-index:1}
+@keyframes sh{0%{opacity:0;transform:translate(0,0) rotate(25deg)}15%{opacity:1}100%{opacity:0;transform:translate(320px,150px) rotate(25deg)}}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="cv"></canvas>
+<div id="lb" onclick="this.classList.remove('on')"><img id="lbi" alt=""></div>
+
+<section id="s0" class="on">
+  <div class="gift">🎁</div>
+  <h1 id="t0"></h1>
+  <p>Nyalakan suara kalau ada, lalu ketuk tombol untuk mulai klipnya.</p>
+  <button onclick="go(1)">Putar kejutan ▶</button>
+</section>
+
+<section id="s1">
+  <div class="moon"></div>
+  <button id="skip" onclick="go(2)">Lewati ›</button>
+  <div id="stage"></div>
+  <div id="barw"><div id="bar"></div></div>
+</section>
+
+<section id="s2">
+  <h1>Tiup lilinnya!</h1>
+  <p id="hint">Sentuh apinya, lalu make a wish 🕯️</p>
+  <div class="cake"><div class="plate"></div><i class="l1"></i><i class="l2"></i>
+   <span class="num n1">1</span><span class="num n2">6</span>
+   <span class="flame f1" onclick="blow()"></span><span class="flame f2" onclick="blow()"></span></div>
+</section>
+
+<section id="s3">
+  <p class="big16" id="b16"></p>
+  <h1 id="ttl"></h1>
+  <div class="letter" id="letter"></div>
+  <button onclick="go(4)">Lihat galeri 📸</button>
+</section>
+
+<section id="s4">
+  <h1>Galeri</h1>
+  <p id="galp"></p>
+  <div class="gal" id="gal"></div>
+  <button onclick="go(5)">Satu hal lagi →</button>
+</section>
+
+<section id="s5">
+  <h1 id="end"></h1>
+  <p id="endp"></p>
+  <button onclick="party()">🎉 Sekali lagi</button>
+</section>
+
+<script>
+/* ============ UBAH BAGIAN INI ============ */
+const NAMA = "";            // isi nama dia, contoh "Rani" (kosongkan kalau tidak mau pakai nama)
+const DARI = "";            // namamu (boleh dikosongkan)
+const LAHIR = {tahun:2010, bulan:12, tanggal:21};
+// Foto: tempel URL gambar langsung (berakhiran .jpg/.png/.webp) di "src". Kosongkan "src" kalau belum ada.
+const FOTO = [
+  {src:"", cap:""},
+  {src:"", cap:""},
+  {src:"", cap:""},
+  {src:"", cap:""}
+];
+/* ========================================= */
+
+const $=id=>document.getElementById(id);
+const nm = NAMA ? ", "+NAMA : "";
+const now=new Date();
+let tgt=new Date(now.getFullYear(),LAHIR.bulan-1,LAHIR.tanggal);
+if(now>=new Date(tgt.getTime()+864e5)) tgt=new Date(now.getFullYear()+1,LAHIR.bulan-1,LAHIR.tanggal);
+const UMUR=tgt.getFullYear()-LAHIR.tahun;
+const dari = DARI ? "\n\n— "+DARI : "";
+
+const BLN=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+const SCENES=[
+ {t:"Hai"+nm+" 👋",d:3200},
+ {t:"Ada satu tanggal yang selalu datang setiap tahun...",d:4400},
+ {t:LAHIR.tanggal+" "+BLN[LAHIR.bulan-1],d:3800,cls:"hl"},
+ {t:"Hari ketika dunia kedatangan seseorang yang spesial.",d:4400},
+ {t:"Dan hari ini, tanggal itu datang lagi 💙",d:4200},
+ {t:"Sekarang kamu sudah sampai di usia...",d:4000},
+ {t:String(UMUR),d:4600,cls:"num16",burst:true},
+ {t:"Semoga ini jadi tahun terbaikmu sejauh ini.",d:4400},
+ {t:"Selamat ulang tahun"+nm+"! 🎂",d:4000,cls:"hl",burst:true}
+];
+const SURAT="Selamat ulang tahun yang ke-"+UMUR+nm+"! 🎉\n\nHari ini kamu resmi menginjak usia "+UMUR+" tahun. Semoga umur yang baru ini membawa lebih banyak hal baik: kesehatan yang selalu terjaga, hati yang tenang, dan hari-hari yang diisi dengan orang-orang yang tulus.\n\nSemoga semua target dan mimpimu satu per satu tercapai, di sekolah maupun di luar sekolah. Tetap jadi pribadi yang terus bertumbuh, berani mencoba hal baru, dan nggak gampang menyerah kalau jalannya lagi nggak mulus.\n\nTerima kasih untuk semua yang pernah terjadi. Apa pun ceritanya, semuanya jadi pelajaran buat kita masing-masing. Aku berharap kamu selalu baik-baik saja dan bahagia dengan jalan yang kamu pilih.\n\nSekali lagi, selamat ulang tahun. Semoga hari ini menyenangkan dan tahun ini jadi tahun terbaikmu sejauh ini. 💙"+dari;
+const PENUTUP=["Happy Sweet "+UMUR+nm+"! 💙","Semoga harimu semanis kuenya dan tahun barumu penuh kabar baik."];
+
+/* latar: bintang + gelembung */
+const bg=$('bg');
+for(let i=0;i<45;i++){const s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';bg.appendChild(s)}
+for(let i=0;i<16;i++){const b=document.createElement('div');b.className='bub';const z=10+Math.random()*34;b.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;animation-duration:${9+Math.random()*12}s;animation-delay:${-Math.random()*15}s`;bg.appendChild(b)}
+
+/* hero */
+$('t0').textContent="Ada kejutan kecil buat kamu"+nm;
+
+function go(n){document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));$('s'+n).classList.add('on');window.scrollTo(0,0);clipId++;
+ if(n==1)playClip();if(n==5){$('end').textContent=PENUTUP[0];$('endp').textContent=PENUTUP[1];party()}}
+let clipId=0,shootIv=null;
+function playClip(){const id=++clipId;const st=$('stage');st.innerHTML='';const bar=$('bar');
+ const total=SCENES.reduce((a,x)=>a+x.d,0);
+ bar.style.transition='none';bar.style.width='0';
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{bar.style.transition='width '+total+'ms linear';bar.style.width='100%'}));
+ clearInterval(shootIv);
+ shootIv=setInterval(()=>{if(id!==clipId){clearInterval(shootIv);return}const e=document.createElement('div');e.className='shoot';e.style.left=Math.random()*60+'%';e.style.top=Math.random()*40+'%';$('s1').appendChild(e);setTimeout(()=>e.remove(),1400)},1800);
+ let i=0;
+ (function next(){if(id!==clipId)return;
+  if(i>=SCENES.length){clearInterval(shootIv);go(2);return}
+  const sc=SCENES[i++];const e=document.createElement('div');e.className='scene '+(sc.cls||'');e.textContent=sc.t;e.style.animationDuration=sc.d+'ms';
+  st.innerHTML='';st.appendChild(e);if(sc.burst)party();setTimeout(next,sc.d)})()}
+function blow(){document.querySelectorAll('.flame').forEach(f=>f.classList.add('off'));$('hint').textContent='Semoga wish-mu terkabul ✨';party();
+ setTimeout(()=>{$('b16').textContent=UMUR;$('ttl').textContent='Happy Birthday'+nm+'!';$('letter').textContent=SURAT;go(3);party()},1800)}
+
+/* galeri */
+const rots=[-5,4,-3,6,-6,3];
+$('galp').textContent=FOTO.some(f=>f.src)?"Ketuk foto untuk memperbesar.":"Belum ada foto. Isi daftar FOTO di kode, atau ketuk kotak untuk memilih dari galeri (hanya tampil di perangkat ini).";
+FOTO.forEach((f,i)=>{const d=document.createElement('div');d.className='pol';d.style.setProperty('--r',rots[i%rots.length]+'deg');
+ const ph=document.createElement('div');ph.className='ph';const cap=document.createElement('small');cap.textContent=f.cap||'';
+ const show=src=>{ph.innerHTML='';const im=new Image();im.alt=f.cap||'';im.src=src;im.onerror=()=>{ph.textContent='Foto gagal dimuat'};ph.appendChild(im);d.dataset.src=src};
+ if(f.src)show(f.src);else ph.textContent='+ foto';
+ d.onclick=()=>{if(d.dataset.src){$('lbi').src=d.dataset.src;$('lb').classList.add('on')}else{const inp=document.createElement('input');inp.type='file';inp.accept='image/*';inp.onchange=()=>{const r=new FileReader();r.onload=e=>show(e.target.result);r.readAsDataURL(inp.files[0])};inp.click()}};
+ d.append(ph,cap);$('gal').appendChild(d)});
+
+/* confetti biru */
+const cv=$('cv'),cx=cv.getContext('2d');let P=[],run=false;
+function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function party(){for(let i=0;i<160;i++)P.push({x:innerWidth/2,y:innerHeight*.55,vx:(Math.random()-.5)*18,vy:Math.random()*-15-2,s:Math.random()*7+4,c:`hsl(${185+Math.random()*60},90%,${55+Math.random()*25}%)`,r:Math.random()*6});
+ for(let i=0;i<16;i++){const e=document.createElement('div');e.className='fl';e.textContent=['💙','✨','🫧','⭐','🦋','🩵'][i%6];e.style.left=Math.random()*95+'vw';e.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),8500)}
+ if(!run){run=true;tick()}}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.y<cv.height+20);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.r+=.2;cx.fillStyle=p.c;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});if(P.length)requestAnimationFrame(tick);else run=false}
+</script>
+</body>
+</html>
